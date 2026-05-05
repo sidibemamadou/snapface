@@ -1,0 +1,12 @@
+<div class="landing-block">
+  <form #emailForm="ngForm" (ngSubmit)="onSubmitForm(emailForm)" > 
+    <label for="emailInput" > Inscrivez-vous pour recevoir notre newsletter
+      <input type="email" id="emailInput" [(ngModel)]="userEmail" name="userEmail" >
+      <button type="submit">OK</button>
+    </label>
+  </form>
+    <img src="/assets/snapface-logo.png" alt="Snapface logo">
+    <div class="landing-links">
+      <button (click)="OnContinue()">Continuer vers Snapface</button>
+    </div>
+  </div>
